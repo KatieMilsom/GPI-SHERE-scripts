@@ -3,3 +3,4 @@
 *.txt
 *.pdf
 /azimuthal_profiles/*/
+.DS_Store
