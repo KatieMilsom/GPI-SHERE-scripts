@@ -3,4 +3,5 @@
 *.txt
 *.pdf
 /azimuthal_profiles/*/
+/normalisation_scaling/*/
 .DS_Store
