@@ -5,4 +5,5 @@
 /azimuthal_profiles/*/
 /deprojection/*/
 /normalisation_scaling/*/
+/radial_profiles/*/
 .DS_Store
