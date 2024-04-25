@@ -3,5 +3,6 @@
 *.txt
 *.pdf
 /azimuthal_profiles/*/
+/deprojection/*/
 /normalisation_scaling/*/
 .DS_Store
