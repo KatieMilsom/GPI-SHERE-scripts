@@ -2,6 +2,8 @@
 #with a colour bar and distances in arcsec labelled. A coronagraph covers the star. 
 #The telescope parameters and image directory must be input at the top of the code.
 
+#In the library imshow, 'clim' can be used to changed the colour bar range.
+
 import matplotlib.pyplot as plt
 import sys
 

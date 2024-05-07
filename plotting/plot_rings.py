@@ -3,6 +3,8 @@
 #The image must be a fits file. It's directory and parameters can be input at the 
 #top of the code.
 
+#In the library imshow, 'clim' can be used to changed the colour bar range.
+
 import matplotlib.pyplot as plt
 import sys
 

@@ -3,6 +3,8 @@
 #This code is specifically written to plot the GPI and SHPERE epochs for HD139617 on
 #one plot.
 
+#In the library imshow, 'clim' can be used to changed the colour bar range.
+
 import matplotlib.pyplot as plt
 import matplotlib.lines as lines
 
