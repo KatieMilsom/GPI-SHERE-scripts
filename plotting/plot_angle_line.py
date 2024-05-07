@@ -8,6 +8,8 @@
 #The code outputs the image into a folder tilted 'outputs' in the same directory as
 #this code.
 
+#In the library imshow, 'clim' can be used to changed the colour bar range.
+
 import matplotlib.pyplot as plt
 import sys
 import math
