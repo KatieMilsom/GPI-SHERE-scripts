@@ -11,9 +11,9 @@ angle) for GPI and SPHERE data.
 * deprojection - codes for deprojecting a disc to appear face on in an image (using 
 the PA and inclination of the disc) rather than at an angle.
 
-* normalisation_scaling - codes to initially process the data. This includes codes 
-to convert U and Q images to U_phi and Q_phi, to normalise images and scale with 
-r^2, and to stack images.
+* image_processing - codes to initially process the data. This includes codes to 
+convert U and Q images to U_phi and Q_phi, to normalise images and scale with r^2, 
+and to stack images.
 
 * plotting - codes to plot figures with multiple scattered light images and to plot
 images with annotations.
