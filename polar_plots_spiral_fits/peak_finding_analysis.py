@@ -5,11 +5,9 @@
 #The code expects an input txt file with columns: distance (d), flux (f), error in 
 #flux.
 
-import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
 
-import sys
 import csv
 
 def main():
