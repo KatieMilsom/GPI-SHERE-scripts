@@ -4,7 +4,7 @@
 *.pdf
 /azimuthal_profiles/*/
 /deprojection/*/
-/normalisation_scaling/*/
+/image_processing/*/
 /plotting/*/
 /polar_plots_spiral_fits/*/
 /radial_profiles/*/
